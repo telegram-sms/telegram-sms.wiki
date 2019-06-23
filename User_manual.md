@@ -6,7 +6,7 @@ Telegram SMS is a Telegram Bot that runs on your Android devices. It requires no
 
 ## 1. Startup - Build a Telegram Bot
 
-* Visit [@botfather](https://telegram.me/botfather), and enter  `/newbot` to get a new bot.
+* Visit [@botfather](https://t.me/botfather), and enter  `/newbot` to get a new bot.
 
 > Telegram SMS requires one bot per phone, so please DO NOT share one bot between different phones, or errors might occur.
 
