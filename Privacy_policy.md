@@ -19,8 +19,6 @@ Your messages are sent directly to the API server owned by Telegram. This app do
 
 We will not store any of your private information, including:
 
-- Your contacts
-
 - IMEI or other unique device identifier
 
 - Messages
