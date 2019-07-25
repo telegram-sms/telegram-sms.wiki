@@ -23,6 +23,8 @@ We will not store any of your private information, including:
 
 - Messages
 
+- Call logs
+
 We are strictly following the GDPR standards. If you are under 16 years old, you would be required to obtain your parents' or legal guardian's consent prior to using the software.
 
 ## Provide data to us
