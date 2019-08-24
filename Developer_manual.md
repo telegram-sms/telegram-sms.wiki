@@ -5,9 +5,9 @@
 ## 1.download the latest source code
 
 ```
-git clone https://github.com/qwe7002/telegram-sms.git telegram-sms
+git clone https://github.com/telegram-sms/telegram-sms.git telegram-sms
 cd telegram-sms
-git checkout develop
+git checkout nightly
 ```
 
 ## 2.configure the compilation environment
@@ -21,15 +21,6 @@ export ANDROID_HOME=<Android SDK>
 export KEYSTORE_PASSWORD="PASSWD"
 export ALIAS_PASSWORD="PASSWD"
 export ALIAS="KEY"
-```
-
-Write the version information file and put it in `./app/version.gradle`
-
-```
-ext {
-     appVersionCode = 1
-     appVersionName = "test"
-     }
 ```
 
 ## 3.run compile
